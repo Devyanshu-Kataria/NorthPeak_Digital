@@ -42,9 +42,9 @@ export default function WorkSection() {
     {
       id: 2,
       quote: "They don't just build websites — they think like growth partners. Our organic traffic tripled in 4 months.",
-      initials: "JO",
-      name: "James Okafor",
-      role: "CMO"
+      initials: "DK",
+      name: "Devyanshu Kataria",
+      role: "CEO"
     },
     {
       id: 3,

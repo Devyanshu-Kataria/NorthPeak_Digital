@@ -48,7 +48,8 @@ export default function Footer() {
         {/* Copyright & Back to Top at Very Bottom of Site */}
         <div className="footer-bottom-very-bottom">
           <div className="footer-copyright">
-            <span>© 2026 NORTHPEAK DIGITAL — ALL RIGHTS RESERVED.</span>
+            <span>©  NORTHPEAK DIGITAL 
+              — Built for Digital Heroes Training Task.</span>
           </div>
 
           <button onClick={scrollToTop} className="back-to-top-btn">
